@@ -1,4 +1,4 @@
-import { GripVertical, Trash2, ChevronRight } from 'lucide-react';
+import { GripVertical, Trash2, ChevronRight, Mail, MessageSquare, Bell, Globe } from 'lucide-react';
 import { Variant } from '../types';
 
 interface VariantCardProps {
@@ -30,14 +30,22 @@ export const VariantCard = ({ variant, isExpanded, onClick, onDelete }: VariantC
                 </span>
               )}
             </div>
-            <div className="flex items-center gap-4 text-sm text-gray-600 mb-2">
-              <span>{variant.sent}</span>
-              <span>
-                Conv: <strong className="text-green-600">{variant.conversion}</strong>
-              </span>
-              <span>
-                Open: <strong>{variant.openRate}</strong>
-              </span>
+            <div className="flex items-center gap-3 mb-2">
+              <div className="flex items-center gap-1">
+                <Mail size={14} className="text-indigo-600" />
+                <MessageSquare size={14} className="text-indigo-600" />
+                <Bell size={14} className="text-indigo-600" />
+                <Globe size={14} className="text-gray-400" />
+              </div>
+              <div className="flex items-center gap-4 text-sm text-gray-600">
+                <span>{variant.sent}</span>
+                <span>
+                  Conv: <strong className="text-green-600">{variant.conversion}</strong>
+                </span>
+                <span>
+                  Open: <strong>{variant.openRate}</strong>
+                </span>
+              </div>
             </div>
             <p className="text-sm text-gray-600 italic">"{variant.subject}"</p>
           </div>

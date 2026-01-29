@@ -6,3 +6,4 @@ export { SendTestModal } from './SendTestModal';
 export { AddVariantModal } from './AddVariantModal';
 export { EditDrawer } from './EditDrawer';
 export { ContentHeader } from './ContentHeader';
+export { PersonaSelector } from './PersonaSelector';

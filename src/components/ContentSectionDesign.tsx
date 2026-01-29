@@ -19,6 +19,7 @@ const ContentSectionDesign = () => {
   const [allVariants, setAllVariants] = useState<Variant[]>(initialVariants);
   const [activeVariants, setActiveVariants] = useState(['urgency', 'product', 'final']);
   const [selectedLibraryMessages, setSelectedLibraryMessages] = useState<string[]>([]);
+  const [contentStrategy, setContentStrategy] = useState('Send personalized messages emphasizing urgency and product value. Test different angles to optimize conversion.');
   const [livePreviewData, setLivePreviewData] = useState<LivePreviewData>({
     subject: 'Your cart is waiting—items are selling fast',
     preview: 'Complete your purchase before these items sell out',
@@ -110,6 +111,8 @@ const ContentSectionDesign = () => {
           <ContentHeader
             variantCount={activeVariants.length}
             conversionRate="23%"
+            strategy={contentStrategy}
+            onStrategyChange={setContentStrategy}
           />
 
           <div className="space-y-4">
